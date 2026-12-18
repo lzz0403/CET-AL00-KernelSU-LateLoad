@@ -1,0 +1,9 @@
+# Reference inputs and reproducible outputs. These files are intentionally absent.
+9e193ffdaada8577e14a04fb19403256b3fa4991fae1331c7956e083c098a7b1  DFRoot_4.7-official.apk
+1dc45a41991c7db2e23e21d3ecd769640dfce3a9eeb2c9fd1b2248b1578ad3db  libdfroot-v4.7-original.so
+9a184de176756cc4ba6da3f6fba8fb036bc7ab5f7ac3b15f5c8e9ab85f80c269  dfroot_trace_bridge.bin
+42f164cfcbe6c28fdb418d3205c6bbb731791a679f5dc01080400a10d1b74510  libdfroot-v4.7-cet-trace.so
+253d6cfb5085a25ca65270c4916b8a645da36d6ea6426599bad82b8b3c052419  kernelsu_shim_v3-dco-donor.ko
+9e8b67368ab04f5e3e9a735327fa3ae6c9ac02fef079b2c0a2281fdc82738d68  dco-kernelsu-shim-v3-cet.ko
+df44c8b1d06a11c394b72b65bc292c40616abcfec4f00a08e7f8f46b98c5bf58  dco-libksud.so
+bb3cf8cd3b9ffad000143c87f521074d675672ba0c803c444c50262e26c2fd69  BakaSU_v4.2.0-rc3_35309-arm64-v8a-release.apk

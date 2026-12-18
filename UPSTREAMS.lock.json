@@ -1,0 +1,58 @@
+{
+  "generated_on": "2026-12-18",
+  "upstreams": [
+    {
+      "name": "DFRoot",
+      "url": "https://github.com/diabl0w/DFRoot.git",
+      "commit": "49e992ef3c9f7ec03c8efea6e3cf552f7ec6a347",
+      "tag": "v4.7",
+      "license": "GPL-2.0",
+      "role": "used"
+    },
+    {
+      "name": "sesame-root",
+      "url": "https://github.com/Haoyu-UT/sesame-root.git",
+      "commit": "39a53c0399e1802760d7e5f6bc3db90d51b2759c",
+      "license": "Apache-2.0",
+      "role": "used_timer_backend"
+    },
+    {
+      "name": "DCO-AL00-43499-FullRoot-Chain",
+      "url": "https://github.com/xixiaobei-bei/DCO-AL00-43499-FullRoot-Chain.git",
+      "commit": "800c3e2a31c5ef5413fd0936995b8b25680f73ba",
+      "license": "GPL-3.0",
+      "role": "used_late_load_assets"
+    },
+    {
+      "name": "KernelSU",
+      "url": "https://github.com/tiann/KernelSU.git",
+      "commit": "0c0fdb960178fa12d80d6cbcfdcb6ad8be6a865d",
+      "license": "GPL-3.0",
+      "role": "upstream_reference"
+    },
+    {
+      "name": "ic-timer-lpe",
+      "url": "https://github.com/kzktor/ic-timer-lpe.git",
+      "commit": "0e94991f57f457f992705f90f8f50383faa2b5f5",
+      "license": "GPL-3.0",
+      "role": "research_reference_not_binary_source"
+    },
+    {
+      "name": "RebirthRoot",
+      "url": "https://github.com/xplicit-dev/RebirthRoot.git",
+      "commit": "e1b3152c375c8fcc2cc6170071721134a4450db2e",
+      "license": "upstream",
+      "role": "evaluated_not_used"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "BakaSU_v4.2.0-rc3_35309-arm64-v8a-release.apk",
+      "source": "https://github.com/Baka-SU/BakaSU/actions/runs/49481745458",
+      "sha256": "bb3cf8cd3b9ffad000143c87f521074d675672ba0c803c444c50262e26c2fd69",
+      "certificate_sha256": "d3469712b6214462764a1d8d3e5cbe1d6819a0b629791b9f4101867821f1df64",
+      "license": "GPL-3.0",
+      "redistributed": false
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "devices": {
+    "HWCET": {
+      "phys": {
+        "load": "0xa8000000",
+        "offset": null
+      }
+    }
+  },
+  "ghostlock": null,
+  "kernel": {
+    "dirtyfrag": "unknown",
+    "heap": {
+      "collisions": 8,
+      "stride": null
+    },
+    "image_base": "0xffffffc010000000",
+    "kdp": false,
+    "struct": {
+      "cred": {
+        "caps": {
+          "count": 5,
+          "mask": "0x3ffffffffff",
+          "offset": 40
+        },
+        "copy_size": 168,
+        "refs": {
+          "group_info": {
+            "image": "0xffffffc082775ac8",
+            "offset": 144
+          },
+          "ucounts": null,
+          "user": {
+            "image": "0xffffffc0827748d8",
+            "offset": 128
+          },
+          "user_ns": {
+            "image": "0xffffffc0827746a0",
+            "offset": 136
+          }
+        },
+        "security": 120,
+        "security_sid": 4,
+        "uid": 4,
+        "usage": {
+          "offset": 0,
+          "size": 4,
+          "value": 256
+        }
+      },
+      "rt_mutex": {
+        "size": null
+      },
+      "selinux_state": {
+        "enforcing": 0,
+        "initialized": 2
+      },
+      "task": {
+        "atomic_flags": null,
+        "comm": 1968,
+        "cred": 1952,
+        "normal_prio": 340,
+        "pi_blocked_on": null,
+        "pi_lock": null,
+        "pi_top_task": null,
+        "pi_waiters": null,
+        "pid": null,
+        "prio": 332,
+        "real_cred": 1944,
+        "sched_task_group": 1040,
+        "seccomp": 2152,
+        "tasks": null,
+        "tgid": null
+      },
+      "waiter": {
+        "lock": null,
+        "pi_tree": null,
+        "shape": "compact",
+        "task": null,
+        "wake_state": null
+      }
+    },
+    "symbols": {
+      "boot_id": "0x29defb9",
+      "empty_zero_page": "0x2985000",
+      "init_cred": "0x2775ad0",
+      "init_groups": "0x2775ac8",
+      "init_task": "0x275b140",
+      "init_ucounts": null,
+      "init_user_ns": "0x27746a0",
+      "loggers_0_1": "0x274f210",
+      "nf_logger": "0x274f2d8",
+      "panic_on_warn": "0x2749dcc",
+      "root_task_group": "0x2989f00",
+      "root_user": "0x27748d8",
+      "security_hook_heads": "0x2466df8",
+      "selinux_blob_sizes": "0x2467488",
+      "selinux_state": "0x29d2a08",
+      "sig_enforce": "0x280e1c0"
+    }
+  },
+  "mode": null,
+  "release": "5.10.136-ga9c554378a4c-dirty",
+  "safe_mode": false,
+  "schema_version": 4,
+  "timer": {
+    "cred": {
+      "alloc_size": 192,
+      "request_size": 168
+    },
+    "match_bits": 21,
+    "node_offset": 120,
+    "object_size": 280,
+    "sites": {
+      "task_alloc": {
+        "low_bits": "0x142c2c"
+      },
+      "timer": {
+        "offset": "0x221168"
+      }
+    },
+    "task_alloc_size": 4992,
+    "trace": {
+      "gfp": {
+        "offset": 20,
+        "size": 4
+      }
+    },
+    "trigger": "core_state"
+  }
+}

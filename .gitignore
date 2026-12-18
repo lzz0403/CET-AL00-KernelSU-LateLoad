@@ -1,0 +1,28 @@
+# This repository deliberately contains no redistributable exploit payloads,
+# firmware, phone data, or signing material.
+*.apk
+*.apks
+*.aab
+*.ko
+*.so
+*.elf
+*.img
+*.bin
+*.log
+*.pstore
+vmlinux*
+boot*.img
+payload/
+out/
+build/
+private/
+device-dumps/
+*.keystore
+*.jks
+*.pem
+*.key
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/

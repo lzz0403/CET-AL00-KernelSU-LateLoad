@@ -1,0 +1,1 @@
+ksu|com.resukisu.resukisu|/data/local/tmp/ghostlock-app/ksu-cet-handoff.sh|android12-5.10
